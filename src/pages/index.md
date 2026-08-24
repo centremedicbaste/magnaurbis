@@ -13,7 +13,7 @@ tags: ["pages"]
 seccion: index
 
 home_image: /assets/static/images/casa2.webp 
-home_video: https://res.cloudinary.com/manuel-ruiz/video/upload/v1731396624/xvyicosnmkxss2z2meyo.mp4
+home_video: https://media.digitalstrategy.es/magnaurbis.mp4
 
 introbenefits_class: bg-dark
 
