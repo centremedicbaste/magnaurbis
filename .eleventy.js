@@ -31,6 +31,7 @@ module.exports = function (eleventyConfig) {
   eleventyConfig.addDataExtension("json", (contents) => JSON.parse(contents));
   eleventyConfig.addTemplateFormats("njk");
   eleventyConfig.addPassthroughCopy("./src/assets");
+  eleventyConfig.addPassthroughCopy("src/53da5864ad133ed4140cf1eb84f7a6d1.txt"); // IndexNow (pekeseo)
   eleventyConfig.addPassthroughCopy("src/pages", "pages");
   eleventyConfig.addPassthroughCopy("src/site.webmanifest");
   eleventyConfig.addPassthroughCopy("src/robots.txt");
