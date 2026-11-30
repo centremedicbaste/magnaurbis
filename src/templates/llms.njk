@@ -1,0 +1,35 @@
+---
+permalink: /llms.txt
+eleventyExcludeFromCollections: true
+---
+# Magna Urbis
+
+> Administración de fincas, comunidades de propietarios y gestión de patrimonios inmobiliarios en Barcelona desde 1908. Cuatro generaciones de administradores de fincas. Oficina en la Casa de les Punxes (Avda. Diagonal, 416, Barcelona).
+
+Magna Urbis ({{ global_index.empresa_legal }}) es una empresa de servicios inmobiliarios de Barcelona centrada en la administración de comunidades de propietarios y en la gestión de patrimonios inmobiliarios en régimen de alquiler. Administra edificios residenciales, de oficinas e industriales, y se encarga de la gestión económica y administrativa, de las incidencias y obras, de la ejecución de acuerdos y del asesoramiento legal y normativo. También alquila o vende inmuebles de sus clientes y ofrece asesoría jurídica inmobiliaria (contratos, sucesiones y fiscalidad inmobiliaria).
+
+## Servicios
+{% for item in global_index.services %}
+- [{{ item.service_name }}]({{ global_index.url }}/{{ item.service_link }}/): {{ item.service_content | trim | replace("  ", " ") }}
+{%- endfor %}
+
+## Contacto
+
+- Dirección: {{ site.address }}
+- Teléfono: {{ global_index.phone }}
+- Email: {{ global_index.email }}
+- Formulario de contacto: {{ global_index.url }}/contacta/
+- Zona de servicio: Barcelona
+
+## Páginas
+{% for p in collections.all | sort(attribute="url") %}
+{%- if p.url and p.data.metaTitle and p.data.metaRobots and "noindex" not in p.data.metaRobots and not p.url.startsWith("/blog/") and not p.url.startsWith("/legal/") %}
+- [{{ p.data.metaTitle | trim }}]({{ global_index.url }}{{ p.url }}): {{ p.data.metaDescription | trim }}
+{%- endif %}
+{%- endfor %}
+
+## Opcional
+
+- [Aviso legal]({{ global_index.url }}/legal/aviso-legal/)
+- [Política de privacidad]({{ global_index.url }}/legal/politica-de-privacidad/)
+- [Sitemap]({{ global_index.url }}/sitemap.xml)

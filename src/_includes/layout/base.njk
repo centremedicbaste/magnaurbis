@@ -82,19 +82,26 @@
     })(window, document, 'script', 'dataLayer', '{{ global_index.tag_manager }}');
   </script>
   {% endif %}
+  {#- sameAs: solo perfiles que existan y estén enlazados en la web (global_index.social_*). Hoy no hay ninguno. -#}
+  {%- set perfiles = [] -%}
+  {%- for red in [global_index.social_linkedin, global_index.social_instagram, global_index.social_youtube] -%}
+    {%- if red -%}{%- set perfiles = (perfiles.push(red), perfiles) -%}{%- endif -%}
+  {%- endfor %}
   <script type="application/ld+json">
       {
         "@context": "https://schema.org",
-        "@type": "RealEstateAgent",
+        "@type": ["RealEstateAgent", "ProfessionalService"],
+        "@id": "https://magnaurbis.com/#empresa",
         "name": "Magna Urbis",
-        "url": "https://magnaurbis.com",
+        "legalName": "{{ global_index.empresa_legal }}",
+        "url": "https://magnaurbis.com/",
         "logo": "https://magnaurbis.com/assets/static/favicons/android-chrome-192x192.png",
         "image": "https://magnaurbis.com{{ global_index.home_image }}",
-        "description": "Magna Urbis, expertos en administración de fincas y gestión de patrimonios inmobiliarios en Barcelona con más de 100 años de experiencia.",
+        "description": "Administración de fincas, comunidades de propietarios y gestión de patrimonios inmobiliarios en Barcelona desde 1908. Cuatro generaciones de administradores de fincas.",
         "foundingDate": "1908",
         "address": {
           "@type": "PostalAddress",
-          "streetAddress": "Avda. Diagonal, 416, 1-1",
+          "streetAddress": "Avda. Diagonal, 416, 1-1 (Casa de les Punxes)",
           "addressLocality": "Barcelona",
           "addressRegion": "Cataluña",
           "postalCode": "08037",
@@ -111,40 +118,29 @@
           "@type": "City",
           "name": "Barcelona"
         },
-        "priceRange": "$$",
-        {% if global_index.social_linkedin or global_index.social_instagram or global_index.social_youtube %}
-        "sameAs": [
-          {% if global_index.social_linkedin %}"{{ global_index.social_linkedin }}"{% endif %}
-          {% if global_index.social_instagram %},  "{{ global_index.social_instagram }}"{% endif %}
-          {% if global_index.social_youtube %},  "{{ global_index.social_youtube }}"{% endif %}
-        ],
-        {% endif %}
-        "serviceOffered": [
-          {
-            "@type": "Service",
-            "serviceType": "Administración de Fincas",
-            "description": "Administramos inmuebles residenciales y Comunidades de Propietarios en Barcelona.",
-            "url": "https://magnaurbis.com/administracion-de-fincas/"
-          },
-          {
-            "@type": "Service",
-            "serviceType": "Gestión de Patrimonios Inmobiliarios",
-            "description": "Adaptamos la gestión de tus bienes a tus necesidades, optimizando seguridad y rentabilidad.",
-            "url": "https://magnaurbis.com/patrimonios-inmobiliarios/"
-          },
-          {
-            "@type": "Service",
-            "serviceType": "Gestión Comercial Inmobiliaria",
-            "description": "Nos encargamos de alquilar o vender tus propiedades con comercialización intensiva.",
-            "url": "https://magnaurbis.com/gestion-comercial/"
-          },
-          {
-            "@type": "Service",
-            "serviceType": "Asesoría Jurídica Inmobiliaria",
-            "description": "Asesoramiento en contratos inmobiliarios, sucesiones y fiscalidad inmobiliaria.",
-            "url": "https://magnaurbis.com/asesoria-juridica/"
-          }
-        ]
+        "knowsAbout": ["Administración de fincas", "Comunidades de propietarios", "Gestión de patrimonios inmobiliarios", "Gestión de alquileres", "Asesoría jurídica inmobiliaria"],
+        {%- if perfiles.length %}
+        "sameAs": {{ perfiles | dump | safe }},
+        {%- endif %}
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Servicios inmobiliarios en Barcelona",
+          "itemListElement": [
+            {%- for item in global_index.services %}
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": {{ item.service_name | dump | safe }},
+                "description": {{ item.service_content | trim | dump | safe }},
+                "url": "https://magnaurbis.com/{{ item.service_link }}/",
+                "areaServed": { "@type": "City", "name": "Barcelona" },
+                "provider": { "@id": "https://magnaurbis.com/#empresa" }
+              }
+            }{% if not loop.last %},{% endif %}
+            {%- endfor %}
+          ]
+        }
       }
   </script>
   <script type="application/ld+json">
