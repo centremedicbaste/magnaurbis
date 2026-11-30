@@ -116,6 +116,11 @@ collections:
           - {label: "Servicio 4 Img", name: "servicio4_img", widget: "string"}
           - {label: "Contacta 4 Title", name: "contacta_4_title", widget: "string"}
           - {label: "Contacta 4 Subtitle", name: "contacta_4_subtitle", widget: "string"}
+          - {label: "Respuesta: título (H2)", name: "respuesta_titulo", widget: "string", required: false}
+          - {label: "Respuesta (130-170 palabras; párrafos separados por una línea en blanco)", name: "respuesta", widget: "text", required: false}
+          - {label: "Enlaces relacionados", name: "enlaces", widget: "list", required: false, fields: [{label: "Texto", name: "texto", widget: "string"}, {label: "URL", name: "url", widget: "string"}]}
+          - {label: "FAQ: título", name: "faq_titulo", widget: "string", required: false}
+          - {label: "FAQ", name: "faq", widget: "list", required: false, fields: [{label: "Pregunta", name: "pregunta", widget: "string"}, {label: "Respuesta", name: "respuesta", widget: "text"}]}
   - name: "patrimonios"
     label: "Patrimonios Inmobiliarios"
     files:
@@ -155,6 +160,11 @@ collections:
           - {label: "Servicios Title", name: "servicios", widget: "string"}
           - {label: "Contacta 4 Title", name: "contacta_4_title", widget: "string"}
           - {label: "Contacta 4 Subtitle", name: "contacta_4_subtitle", widget: "string"}
+          - {label: "Respuesta: título (H2)", name: "respuesta_titulo", widget: "string", required: false}
+          - {label: "Respuesta (130-170 palabras; párrafos separados por una línea en blanco)", name: "respuesta", widget: "text", required: false}
+          - {label: "Enlaces relacionados", name: "enlaces", widget: "list", required: false, fields: [{label: "Texto", name: "texto", widget: "string"}, {label: "URL", name: "url", widget: "string"}]}
+          - {label: "FAQ: título", name: "faq_titulo", widget: "string", required: false}
+          - {label: "FAQ", name: "faq", widget: "list", required: false, fields: [{label: "Pregunta", name: "pregunta", widget: "string"}, {label: "Respuesta", name: "respuesta", widget: "text"}]}
   - name: "gestioncomercial"
     label: "Gestión Comercial"
     files:
@@ -227,6 +237,89 @@ collections:
           - {label: "Benefit 6 Description", name: "introbenefits_6description", widget: "text"}
           - {label: "Benefit 7 Title", name: "introbenefits_7title", widget: "string"}
           - {label: "Benefit 7 Description", name: "introbenefits_7description", widget: "text"}
+          - {label: "Servicios Title", name: "servicios", widget: "string"}
+          - {label: "Contacta 4 Title", name: "contacta_4_title", widget: "string"}
+          - {label: "Contacta 4 Subtitle", name: "contacta_4_subtitle", widget: "string"}
+          - {label: "Respuesta: título (H2)", name: "respuesta_titulo", widget: "string", required: false}
+          - {label: "Respuesta (130-170 palabras; párrafos separados por una línea en blanco)", name: "respuesta", widget: "text", required: false}
+          - {label: "Enlaces relacionados", name: "enlaces", widget: "list", required: false, fields: [{label: "Texto", name: "texto", widget: "string"}, {label: "URL", name: "url", widget: "string"}]}
+          - {label: "FAQ: título", name: "faq_titulo", widget: "string", required: false}
+          - {label: "FAQ", name: "faq", widget: "list", required: false, fields: [{label: "Pregunta", name: "pregunta", widget: "string"}, {label: "Respuesta", name: "respuesta", widget: "text"}]}
+  - name: "comunidades"
+    label: "Comunidades de propietarios"
+    files:
+      - label: "Página de Comunidades de propietarios"
+        name: "comunidades"
+        file: "src/pages/comunidades.md"
+        fields:
+          - {label: "Meta title [seo]", name: "metaTitle", widget: "string"}
+          - {label: "Meta description [seo]", name: "metaDescription", widget: "text"}
+          - {label: "Meta keywords [seo]", name: "metaKeywords", widget: "string"}
+          - {label: "Sección", name: "seccion", widget: "string"}
+          - {label: "Hero Description", name: "hero_description", widget: "string"}
+          - {label: "Hero Title", name: "hero_title", widget: "string"}
+          - {label: "Hero Button", name: "hero_btn", widget: "string"}
+          - {label: "Home Image", name: "home_image", widget: "image"}
+          - {label: "Intro Benefits 2 Subtitle", name: "introbenefits2_subtitle", widget: "string"}
+          - {label: "Intro Benefits 2 Content", name: "introbenefits2_content", widget: "text"}
+          - {label: "Intro Benefits Title", name: "introbenefits_title", widget: "string"}
+          - {label: "Intro Benefits Subtitle", name: "introbenefits_subtitle", widget: "string"}
+          - {label: "Benefit 1 Title", name: "introbenefits_1title", widget: "string"}
+          - {label: "Benefit 1 Description", name: "introbenefits_1description", widget: "text"}
+          - {label: "Benefit 2 Title", name: "introbenefits_2title", widget: "string"}
+          - {label: "Benefit 2 Description", name: "introbenefits_2description", widget: "text"}
+          - {label: "Benefit 3 Title", name: "introbenefits_3title", widget: "string"}
+          - {label: "Benefit 3 Description", name: "introbenefits_3description", widget: "text"}
+          - {label: "Benefit 4 Title", name: "introbenefits_4title", widget: "string"}
+          - {label: "Benefit 4 Description", name: "introbenefits_4description", widget: "text"}
+          - {label: "Benefit 5 Title", name: "introbenefits_5title", widget: "string"}
+          - {label: "Benefit 5 Description", name: "introbenefits_5description", widget: "text"}
+          - {label: "Benefit 6 Title", name: "introbenefits_6title", widget: "string"}
+          - {label: "Benefit 6 Description", name: "introbenefits_6description", widget: "text"}
+          - {label: "Respuesta: título (H2)", name: "respuesta_titulo", widget: "string", required: false}
+          - {label: "Respuesta (130-170 palabras; párrafos separados por una línea en blanco)", name: "respuesta", widget: "text", required: false}
+          - {label: "Enlaces relacionados", name: "enlaces", widget: "list", required: false, fields: [{label: "Texto", name: "texto", widget: "string"}, {label: "URL", name: "url", widget: "string"}]}
+          - {label: "FAQ: título", name: "faq_titulo", widget: "string", required: false}
+          - {label: "FAQ", name: "faq", widget: "list", required: false, fields: [{label: "Pregunta", name: "pregunta", widget: "string"}, {label: "Respuesta", name: "respuesta", widget: "text"}]}
+          - {label: "Servicios Title", name: "servicios", widget: "string"}
+          - {label: "Contacta 4 Title", name: "contacta_4_title", widget: "string"}
+          - {label: "Contacta 4 Subtitle", name: "contacta_4_subtitle", widget: "string"}
+  - name: "alquileres"
+    label: "Gestión de alquileres"
+    files:
+      - label: "Página de Gestión de alquileres"
+        name: "alquileres"
+        file: "src/pages/alquileres.md"
+        fields:
+          - {label: "Meta title [seo]", name: "metaTitle", widget: "string"}
+          - {label: "Meta description [seo]", name: "metaDescription", widget: "text"}
+          - {label: "Meta keywords [seo]", name: "metaKeywords", widget: "string"}
+          - {label: "Sección", name: "seccion", widget: "string"}
+          - {label: "Hero Description", name: "hero_description", widget: "string"}
+          - {label: "Hero Title", name: "hero_title", widget: "string"}
+          - {label: "Hero Button", name: "hero_btn", widget: "string"}
+          - {label: "Home Image", name: "home_image", widget: "image"}
+          - {label: "Intro Benefits 2 Subtitle", name: "introbenefits2_subtitle", widget: "string"}
+          - {label: "Intro Benefits 2 Content", name: "introbenefits2_content", widget: "text"}
+          - {label: "Intro Benefits Title", name: "introbenefits_title", widget: "string"}
+          - {label: "Intro Benefits Subtitle", name: "introbenefits_subtitle", widget: "string"}
+          - {label: "Benefit 1 Title", name: "introbenefits_1title", widget: "string"}
+          - {label: "Benefit 1 Description", name: "introbenefits_1description", widget: "text"}
+          - {label: "Benefit 2 Title", name: "introbenefits_2title", widget: "string"}
+          - {label: "Benefit 2 Description", name: "introbenefits_2description", widget: "text"}
+          - {label: "Benefit 3 Title", name: "introbenefits_3title", widget: "string"}
+          - {label: "Benefit 3 Description", name: "introbenefits_3description", widget: "text"}
+          - {label: "Benefit 4 Title", name: "introbenefits_4title", widget: "string"}
+          - {label: "Benefit 4 Description", name: "introbenefits_4description", widget: "text"}
+          - {label: "Benefit 5 Title", name: "introbenefits_5title", widget: "string"}
+          - {label: "Benefit 5 Description", name: "introbenefits_5description", widget: "text"}
+          - {label: "Benefit 6 Title", name: "introbenefits_6title", widget: "string"}
+          - {label: "Benefit 6 Description", name: "introbenefits_6description", widget: "text"}
+          - {label: "Respuesta: título (H2)", name: "respuesta_titulo", widget: "string", required: false}
+          - {label: "Respuesta (130-170 palabras; párrafos separados por una línea en blanco)", name: "respuesta", widget: "text", required: false}
+          - {label: "Enlaces relacionados", name: "enlaces", widget: "list", required: false, fields: [{label: "Texto", name: "texto", widget: "string"}, {label: "URL", name: "url", widget: "string"}]}
+          - {label: "FAQ: título", name: "faq_titulo", widget: "string", required: false}
+          - {label: "FAQ", name: "faq", widget: "list", required: false, fields: [{label: "Pregunta", name: "pregunta", widget: "string"}, {label: "Respuesta", name: "respuesta", widget: "text"}]}
           - {label: "Servicios Title", name: "servicios", widget: "string"}
           - {label: "Contacta 4 Title", name: "contacta_4_title", widget: "string"}
           - {label: "Contacta 4 Subtitle", name: "contacta_4_subtitle", widget: "string"}

@@ -1,0 +1,21 @@
+<!-- servicios_enlaces.njk -->
+<!-- servicios_enlaces.njk: un H2 y un enlace de texto por servicio (portada) -->
+<section class="ptr-120 pbr-120 front-section" data-scroll-section>
+  <div class="container-global-3 mx-auto">
+    <div class="row mb-64">
+      <div class="col-xs-12 col-lg-10">
+        <div class="text-18-r c-accent mb-24">{{ servicios_enlaces_antetitulo or "Nuestros servicios" }}</div>
+        <p class="h3">{{ servicios_enlaces_intro or "Administración de fincas, comunidades de propietarios y gestión de patrimonios en Barcelona desde 1908." }}</p>
+      </div>
+    </div>
+    <div class="row">
+      {% for item in global_index.services %}
+      <div class="col-xs-12 col-md-6 mb-64">
+        <h2 class="h4 mb-16">{{ item.service_titulo or item.service_name }}</h2>
+        <p class="p1 mb-16">{{ item.service_content | trim }}</p>
+        <a class="p1 c-accent" href="/{{ item.service_link }}/">{{ item.service_cta or ("Ver " + (item.service_name | lower)) }} →</a>
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>

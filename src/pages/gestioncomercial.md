@@ -44,7 +44,7 @@ introbenefits_3description: Ofrecemos gestión integral de incidencias y obras- 
 introbenefits_4title: ESTUDIOS DE INVERSIÓN INMOBILIARIA
 introbenefits_4description: Realizamos estudios de inversión inmobiliaria, analizando oportunidades y riesgos. Proporcionamos informes detallados que te ayudan a tomar decisiones informadas y rentables.
 
-introbenefits_5title: ASESORIAMIENTO JURÍDICO
+introbenefits_5title: ASESORAMIENTO JURÍDICO
 introbenefits_5description: Ofrecemos asesoramiento jurídico en administración de fincas, garantizando el cumplimiento legal, resolución de conflictos y protección de tus derechos e intereses.
 
 
