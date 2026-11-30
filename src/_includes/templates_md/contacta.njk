@@ -144,13 +144,10 @@ function validateForm() {
         }).then(response => {
             if (response.ok) {
                 document.getElementById('modalMensajeEnviado').style.display = 'flex';
-                // Tracking: evento de conversión de formulario
+                // Conversión en GA4 (solo si el envío ha salido bien). No se manda ningún dato personal.
+                if (typeof window.muGA4 === 'function') window.muGA4('generate_lead', { form_name: 'contacto' });
                 window.dataLayer = window.dataLayer || [];
-                window.dataLayer.push({
-                    'event': 'form_submission',
-                    'form_name': 'contacto',
-                    'form_location': window.location.pathname
-                });
+                window.dataLayer.push({ 'event': 'lead_enviado', 'form_name': 'contacto', 'form_location': window.location.pathname });
                 form.reset();
             } else {
                 alert('Hubo un error al enviar el mensaje.');

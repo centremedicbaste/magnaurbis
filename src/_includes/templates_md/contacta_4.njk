@@ -5,6 +5,7 @@
             <div class="col-xs-12 text-center ptr-120 pbr-120">
                 <div class="text-18-r mb-24 c-accent"> {{contacta_4_title | mdbr |safe}}</div>
                 <div class="fluid-4-r">{{contacta_4_subtitle | mdbr |safe}}</div>
+                <div class="p1 mt-16">o llámanos al <a class="c-accent" href="tel:{{ (telefono or global_index.phone) | replace(' ', '') | replace(',', '') }}">{{ (telefono or global_index.phone) | replace('+34 ', '') | replace(',', '') }}</a></div>
             </div>
         </div>
         <form name="contactformulario" method="POST" data-netlify="true" netlify-honeypot="bot-field" id="contactForm"
@@ -118,12 +119,6 @@
         var form = document.getElementById('contactForm');
         var data = new FormData(form);
 
-        // Capturar datos antes del reset
-        var userEmail = (form.querySelector('#email') || {}).value || '';
-        var userName = (form.querySelector('#nombre') || {}).value || '';
-        var userPhone = (form.querySelector('#telefono') || {}).value || '';
-        var userEmpresa = (form.querySelector('#empresa') || {}).value || '';
-
         fetch('/', {
             method: 'POST',
             body: data
@@ -131,17 +126,10 @@
             if (response.ok) {
                 document.getElementById('modalMensajeEnviado').style.display = 'flex';
 
-                // Tracking: evento de conversión de formulario con datos del lead
+                // Conversión en GA4 (solo si el envío ha salido bien). No se manda ningún dato personal.
+                if (typeof window.muGA4 === 'function') window.muGA4('generate_lead', { form_name: 'contacto_servicios' });
                 window.dataLayer = window.dataLayer || [];
-                window.dataLayer.push({
-                    'event': 'generate_lead',
-                    'form_name': 'contacto',
-                    'form_location': window.location.pathname,
-                    'user_email': userEmail,
-                    'user_name': userName,
-                    'user_phone': userPhone,
-                    'user_empresa': userEmpresa
-                });
+                window.dataLayer.push({ 'event': 'lead_enviado', 'form_name': 'contacto_servicios', 'form_location': window.location.pathname });
 
                 form.reset();
             } else {
