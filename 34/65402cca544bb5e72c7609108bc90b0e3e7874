@@ -1,0 +1,25 @@
+src/_data/global_index.json
+  s_077a5ebb64d7db::t_af442000e1b5bd 81
+src/_includes/layout/base.njk
+  s_077a5ebb64d7db::t_2bbabd343b6a90 85-89,93-94,96-97,100,104,121-143
+src/templates/llms.njk
+  s_077a5ebb64d7db::t_67098617886061 1-35
+src/templates/redirects.njk
+  s_077a5ebb64d7db::t_da48cd779746fd 1-13
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "3465402cca544bb5e72c7609108bc90b0e3e7874",
+  "prompts": {},
+  "sessions": {
+    "s_077a5ebb64d7db": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "638e2ad6-4653-4b17-85e7-5541a3c4ac71",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Manuel Ruiz <manuelruizredondo@gmail.com>"
+    }
+  }
+}
