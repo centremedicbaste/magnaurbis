@@ -1,5 +1,5 @@
 ---
-metaTitle: Gestión de patrimonios inmobiliarios en Barcelona | Optimización y rentabilidad | Magna Urbis
+metaTitle: Gestión de patrimonios inmobiliarios en Barcelona | Magna Urbis
 hero_description: SERVICIOS
 hero_title: PATRIMONIOS ^ INMOBILIARIOS ^ EN BARCELONA
 hero_btn: CONTACTA CON NOSOTROS
@@ -33,7 +33,7 @@ introbenefits_6title: GESTIÓN COMERCIAL
 box_img_title: Maximiza el valor de tus activos con nuestro servicio de gestión de patrimonio.
 layout: pages/_servicios.njk
 permalink: /patrimonios-inmobiliarios/
-metaDescription: Gestión de patrimonios inmobiliarios en Barcelona | contratos, gestión económica, incidencias y representación ante terceros. Maximizamos la rentabilidad de tus activos.
+metaDescription: "Gestionamos tu patrimonio inmobiliario en alquiler en Barcelona: contratos, gestión económica, incidencias y obras y estudios de rentabilidad. Desde 1908."
 metaKeywords: gestión de patrimonios inmobiliarios barcelona, optimización de activos inmobiliarios, estudios de rentabilidad, representación ante terceros, gestión económica patrimonial
 seccion: Patrimonios inmobiliarios
 introbenefits2_subtitle: Patrimonios Inmobiliarios

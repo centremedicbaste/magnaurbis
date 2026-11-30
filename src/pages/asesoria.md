@@ -1,7 +1,7 @@
 ---
 permalink: /asesoria-juridica/
-metaTitle: Asesoría jurídica inmobiliaria en Barcelona | Comunidades y patrimonios | Magna Urbis
-metaDescription: Asesoría jurídica inmobiliaria en Barcelona para comunidades de propietarios, contratos de alquiler y fiscalidad. Más de 100 años de experiencia a tu lado.
+metaTitle: Asesoría jurídica inmobiliaria en Barcelona | Magna Urbis
+metaDescription: "Asesoramiento jurídico inmobiliario en Barcelona: contratos de alquiler, sucesiones, fiscalidad inmobiliaria y conflictos en comunidades de propietarios. Desde 1908."
 metaKeywords: asesoría jurídica inmobiliaria barcelona, asesoría comunidades de propietarios, contratos de alquiler barcelona, fiscalidad inmobiliaria barcelona, gestión patrimonial legal
 metaRobots: index, follow
 seccion: Asesoría jurídica
