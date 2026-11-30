@@ -1,0 +1,21 @@
+src/pages/asesoria.md
+  s_077a5ebb64d7db::t_e19a7dd71312dc 3-4
+src/pages/patrimonios.md
+  s_077a5ebb64d7db::t_d259087005e746 2,36
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "afc39c4d4cbd3c24ddf567ec603d13998f15b5d7",
+  "prompts": {},
+  "sessions": {
+    "s_077a5ebb64d7db": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "638e2ad6-4653-4b17-85e7-5541a3c4ac71",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Manuel Ruiz <manuelruizredondo@gmail.com>"
+    }
+  }
+}
