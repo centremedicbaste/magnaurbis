@@ -11,6 +11,10 @@
 
 
             <form name="contactformulario" method="POST" data-netlify="true"   netlify-honeypot="bot-field"  id="contactForm" netlify onsubmit="return validateForm()">
+                <!-- Origen del lead (lo rellena /assets/js/origen.js; lo lee pekeseo) -->
+                <input type="hidden" name="pagina-origen" value="">
+                <input type="hidden" name="origen-canal" value="">
+                <input type="hidden" name="origen-campana" value="">
                 <div style="display:none;">
                     <input type="text" name="EmailSecurizado" value="">
                 </div>
