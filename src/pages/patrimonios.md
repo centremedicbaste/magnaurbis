@@ -54,4 +54,33 @@ servicios: CONSULTA EL RESTO DE NUESTROS SERVICIOS
 contacta_4_title: ¿Empezamos?
 tags:
   - pages
+
+respuesta_titulo: ¿En qué consiste la gestión de patrimonios inmobiliarios?
+respuesta: |
+  Existen patrimonios inmobiliarios de todo tipo: desde el propietario con un único inmueble hasta personas o grupos con una cartera amplia y variada de activos. En Magna Urbis adaptamos la gestión a cada perfil, buscando el equilibrio entre seguridad y rentabilidad que mejor encaje contigo.
+
+  Nos ocupamos de las gestiones contractuales, con la redacción, revisión y seguimiento de los contratos; de la gestión económica, con análisis financiero y presupuestos; de las incidencias y obras, y de representarte frente a terceros en las negociaciones con proveedores y entidades. Elaboramos estudios de rentabilidad que analizan ingresos, gastos y potencial de inversión, y llevamos la gestión comercial para alquilar o vender tus inmuebles.
+
+  Todo ello con asesoramiento jurídico y la experiencia de cuatro generaciones gestionando patrimonios en Barcelona desde 1908. Cuéntanos cómo es tu patrimonio y te proponemos cómo gestionarlo.
+enlaces:
+  - texto: Gestión de alquileres en Barcelona
+    url: /gestion-de-alquileres/
+  - texto: Gestión comercial para alquilar o vender
+    url: /gestion-comercial/
+  - texto: Asesoría jurídica inmobiliaria
+    url: /asesoria-juridica/
+  - texto: Cuéntanos tu caso
+    url: /contacta/
+faq_titulo: Preguntas frecuentes sobre la gestión de patrimonios
+faq:
+  - pregunta: ¿Qué tamaño de patrimonio gestionáis?
+    respuesta: Todos. Trabajamos desde con el propietario de un único inmueble hasta con personas o grupos que tienen una cartera amplia y variada de activos inmobiliarios.
+  - pregunta: ¿Qué es un estudio de rentabilidad?
+    respuesta: Es un análisis de los ingresos, los gastos y el potencial de inversión de tus inmuebles, para que tomes decisiones sobre tu patrimonio con datos claros.
+  - pregunta: ¿Me representáis frente a proveedores o entidades?
+    respuesta: Sí. Gestionamos las negociaciones y las relaciones con clientes, proveedores y entidades para proteger tus intereses y tus derechos.
+  - pregunta: ¿También alquiláis o vendéis los inmuebles?
+    respuesta: Sí. Con nuestra gestión comercial alquilamos o vendemos tus propiedades, y te ayudamos a encontrar las que mejor se ajusten a tu perfil patrimonial.
+  - pregunta: ¿Cómo empiezo?
+    respuesta: Escríbenos desde el formulario de contacto o llámanos al 93 619 12 16. Nos cuentas qué patrimonio tienes y te proponemos cómo gestionarlo.
 ---

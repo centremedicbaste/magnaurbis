@@ -1,0 +1,24 @@
+<!-- respuesta_servicio.njk -->
+<!-- respuesta_servicio.njk: bloque de respuesta directa (130-170 palabras) + enlaces relacionados -->
+{% if respuesta %}
+<section class="bg-light ptr-120 pbr-120 front-section" data-scroll-section>
+  <div class="container-global-3 mx-auto">
+    <div class="row">
+      <div class="col-xs-12 col-lg-10">
+        <div class="text-18-r c-accent mb-24">{{ respuesta_antetitulo or seccion }}</div>
+        <h2 class="h3 mb-32">{{ respuesta_titulo }}</h2>
+        {% for parrafo in respuesta.split("\n\n") %}
+        <p class="p1 mb-24">{{ parrafo | trim }}</p>
+        {% endfor %}
+        {% if enlaces %}
+        <ul class="list-clear mt-32">
+          {% for enlace in enlaces %}
+          <li class="mb-16 p1"><a class="c-accent" href="{{ enlace.url }}">{{ enlace.texto }} →</a></li>
+          {% endfor %}
+        </ul>
+        {% endif %}
+      </div>
+    </div>
+  </div>
+</section>
+{% endif %}

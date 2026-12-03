@@ -62,27 +62,51 @@
   "services": [
     {
       "service_name": "Administración de fincas",
-      "service_content": "Administramos inmuebles residenciales y Comunidades de Propietarios en Barcelona.",
+      "service_titulo": "Administración de fincas en Barcelona",
+      "service_content": "Administramos edificios residenciales, de oficinas e industriales y Comunidades de Propietarios en Barcelona.",
       "service_img": "servicio_1",
-      "service_link": "administracion-de-fincas"
+      "service_link": "administracion-de-fincas",
+      "service_cta": "Ver administración de fincas"
+    },
+    {
+      "service_name": "Comunidades de propietarios",
+      "service_titulo": "Administración de comunidades de propietarios",
+      "service_content": "Gestión económica y administrativa, incidencias y obras, ejecución de acuerdos, morosidad y convivencia.",
+      "service_img": "parallax_1",
+      "service_link": "comunidades-de-propietarios",
+      "service_cta": "Ver comunidades de propietarios"
+    },
+    {
+      "service_name": "Gestión de alquileres",
+      "service_titulo": "Gestión de alquileres en Barcelona",
+      "service_content": "Buscamos inquilino y nos ocupamos de los contratos, la gestión económica y las incidencias de tus inmuebles en alquiler.",
+      "service_img": "servicio_3",
+      "service_link": "gestion-de-alquileres",
+      "service_cta": "Ver gestión de alquileres"
     },
     {
       "service_name": "Patrimonios inmobiliarios",
-      "service_content": "Adaptamos la gestión de tus bienes  a tus necesidades, asegurando la optimización entre seguridad  y rentabilidad que mejor se adapte a tu perfil.",
+      "service_titulo": "Gestión de patrimonios inmobiliarios",
+      "service_content": "Adaptamos la gestión de tus bienes a tus necesidades, asegurando la optimización entre seguridad y rentabilidad que mejor se adapte a tu perfil.",
       "service_img": "servicio_2",
-            "service_link": "patrimonios-inmobiliarios"
+      "service_link": "patrimonios-inmobiliarios",
+      "service_cta": "Ver gestión de patrimonios"
     },
     {
       "service_name": "Gestión comercial",
+      "service_titulo": "Gestión comercial: alquiler y venta",
       "service_content": "Nos encargamos de alquilar o vender tus propiedades, y te ayudamos a encontrar aquellas que se ajusten a tus requisitos patrimoniales.",
       "service_img": "servicio_3",
-          "service_link": "gestion-comercial"
+      "service_link": "gestion-comercial",
+      "service_cta": "Ver gestión comercial"
     },
     {
       "service_name": "Asesoría jurídica",
+      "service_titulo": "Asesoría jurídica inmobiliaria",
       "service_content": "Te asesoramos respecto a contratos inmobiliarios, sucesiones y fiscalidad inmobiliaria.",
       "service_img": "servicio_4",
-      "service_link": "asesoria-juridica"
+      "service_link": "asesoria-juridica",
+      "service_cta": "Ver asesoría jurídica"
     }
   ],
   "introbenefits_title": "Nuestros valores fundamentales",

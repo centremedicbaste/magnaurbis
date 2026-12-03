@@ -1,0 +1,35 @@
+<!-- faq_servicio.njk -->
+<!-- faq_servicio.njk: preguntas frecuentes visibles + datos estructurados FAQPage -->
+{% if faq and faq.length %}
+<section class="ptr-120 pbr-120 front-section" data-scroll-section>
+  <div class="container-global-3 mx-auto">
+    <div class="row">
+      <div class="col-xs-12 col-lg-10">
+        <div class="text-18-r c-accent mb-24">{{ seccion }}</div>
+        <h2 class="h3 mb-32">{{ faq_titulo or ("Preguntas frecuentes sobre " + (seccion | lower)) }}</h2>
+        {% for item in faq %}
+        <details class="mb-24 pb-24" style="border-bottom:1px solid rgba(0,0,0,.12)">
+          <summary class="p1 bold" style="cursor:pointer">{{ item.pregunta }}</summary>
+          <p class="p1 mt-16">{{ item.respuesta }}</p>
+        </details>
+        {% endfor %}
+      </div>
+    </div>
+  </div>
+</section>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {%- for item in faq %}
+    {
+      "@type": "Question",
+      "name": {{ item.pregunta | dump | safe }},
+      "acceptedAnswer": { "@type": "Answer", "text": {{ item.respuesta | dump | safe }} }
+    }{% if not loop.last %},{% endif %}
+    {%- endfor %}
+  ]
+}
+</script>
+{% endif %}

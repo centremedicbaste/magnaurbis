@@ -66,4 +66,35 @@ servicio3_content: Alquilamos o vendemos tus propiedades, y te ayudamos a
   
 tags:
   - pages
+
+respuesta_titulo: ¿Qué hace Magna Urbis como administrador de fincas en Barcelona?
+respuesta: |
+  Magna Urbis administra fincas en Barcelona desde 1908: edificios residenciales, de oficinas e industriales, con especial dedicación a las comunidades de propietarios. Somos cuatro generaciones de administradores de fincas y trabajamos desde nuestra oficina de la Casa de les Punxes, en la Avenida Diagonal.
+
+  El servicio cubre la gestión económica de la finca, con presupuestos y optimización de recursos; la gestión administrativa, con los trámites y la organización documental; la gestión de incidencias y obras, supervisando las reparaciones; la ejecución de los acuerdos de los propietarios, y el asesoramiento legal y normativo para que la finca cumpla la normativa. También ayudamos a resolver la morosidad y los problemas de convivencia.
+
+  Adaptamos el servicio a cada edificio. Si tu finca necesita administrador o quieres cambiar de administrador, cuéntanos tu caso y te preparamos un presupuesto sin compromiso.
+enlaces:
+  - texto: Administración de comunidades de propietarios
+    url: /comunidades-de-propietarios/
+  - texto: Asesoría jurídica inmobiliaria
+    url: /asesoria-juridica/
+  - texto: Gestión de patrimonios inmobiliarios
+    url: /patrimonios-inmobiliarios/
+  - texto: Pide presupuesto sin compromiso
+    url: /contacta/
+faq_titulo: Preguntas frecuentes sobre la administración de fincas
+faq:
+  - pregunta: ¿Qué tipo de fincas administráis en Barcelona?
+    respuesta: Administramos edificios residenciales, de oficinas e industriales en Barcelona, con especial dedicación a las comunidades de propietarios.
+  - pregunta: ¿Qué incluye el servicio de administración de fincas?
+    respuesta: La gestión económica y administrativa de la finca, la gestión de incidencias y obras, la ejecución de los acuerdos de los propietarios y el asesoramiento legal y normativo.
+  - pregunta: ¿Cuánto cuesta un administrador de fincas en Barcelona?
+    respuesta: Depende del edificio y de los servicios que necesite. Te preparamos un presupuesto sin compromiso; escríbenos desde el formulario de contacto o llámanos al 93 619 12 16.
+  - pregunta: ¿Os ocupáis de las averías y obras del edificio?
+    respuesta: Sí. Gestionamos las incidencias y obras de la finca, supervisando las reparaciones, controlando la calidad de los trabajos y coordinando los proyectos.
+  - pregunta: ¿Tenéis departamento de seguros?
+    respuesta: Sí. Contamos con un departamento de seguros que proporciona a la finca el asesoramiento que necesita.
+  - pregunta: ¿Dónde está vuestra oficina?
+    respuesta: En la Avenida Diagonal, 416, 1-1, 08037 Barcelona, en la Casa de les Punxes.
 ---
